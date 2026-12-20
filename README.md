@@ -1,4 +1,7 @@
 # Design and Implementation of a Parameterized Network-on-Chip with Duato-Based Adaptive Routing
+<img width="2064" height="512" alt="CDAC_G5" src="https://github.com/user-attachments/assets/79616699-ae90-4198-a57d-12d0df149440" />
+
+
 
 A parameterized 2-D mesh Network-on-Chip (NoC) router in SystemVerilog. Each router has five ports (North, East, South, West, Local) and four virtual channels (VCs) per input port. Routing is **Duato-based adaptive**: VC0 is an XY escape channel that keeps the network deadlock-free, and VC1 to VC3 route adaptively over minimal paths.
 
